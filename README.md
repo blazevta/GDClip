@@ -89,6 +89,10 @@ build.bat release
 
 The mod ends up in `builds\release\blaze.gdclip.geode`. Use `build.bat dev` for a dev build.
 
+## License
+
+[GPL v3](LICENSE). You can use and change the code, but if you share your version it has to be open source under the GPL too.
+
 ---
 
 <div align="center">made by <b>blaze</b></div>
